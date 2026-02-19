@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Important Message for Raina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sound toggle button -->
+    <button id="soundToggle" class="sound-toggle" title="Toggle Sound">
+        <span class="sound-on">🔊</span>
+        <span class="sound-off" style="display:none;">🔇</span>
+    </button>
+
+    <!-- Section 1: The Opening -->
+    <section class="section section-1" id="section1">
+        <div class="spotlight"></div>
+        <div class="content">
+            <h1 class="dramatic-text fade-in">Raina...</h1>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓ Scroll ↓</span>
+        </div>
+    </section>
+
+    <!-- Section 2: The Setup -->
+    <section class="section section-2" id="section2">
+        <div class="content">
+            <p class="reveal-text" data-delay="0">I know you miss him...</p>
+            <p class="reveal-text" data-delay="400">The GOAT...</p>
+            <p class="reveal-text" data-delay="800">The legend...</p>
+            <p class="reveal-text" data-delay="1200">The myth...</p>
+            <p class="reveal-text" data-delay="1600">The man who carries every conversation...</p>
+            <h1 class="reveal-text golden-text" data-delay="2200">PRAHAAS</h1>
+        </div>
+    </section>
+
+    <!-- Section 3: The Empathy -->
+    <section class="section section-3" id="section3">
+        <div class="content">
+            <p class="reveal-text" data-delay="0">Honestly?</p>
+            <p class="reveal-text" data-delay="500">I would miss him too if I were you.</p>
+            <p class="reveal-text italic" data-delay="1000">Who wouldn't?</p>
+            <p class="reveal-text" data-delay="1500">He's literally <span class="golden-text">the greatest of all time.</span></p>
+            <p class="reveal-text" data-delay="2000">Like... objectively speaking.</p>
+            <p class="reveal-text italic smaller" data-delay="2500">(This is a fact, not an opinion)</p>
+        </div>
+    </section>
+
+    <!-- Section 4: The Twist -->
+    <section class="section section-4" id="section4">
+        <div class="content">
+            <p class="reveal-text" data-delay="0">But here's the thing...</p>
+            <p class="reveal-text shake" data-delay="600">The GOAT doesn't want you back.</p>
+            <p class="reveal-text" data-delay="1200">He doesn't like you.</p>
+            <p class="reveal-text" data-delay="1800">He's <em>definitely</em> NOT hitting on you.</p>
+            <p class="reveal-text beat" data-delay="2800">...</p>
+            <p class="reveal-text pink-text" data-delay="3500">...actually he might be hitting on you</p>
+            <p class="reveal-text pink-text bigger" data-delay="4200">yeah nah he's definitely hitting on you</p>
+            <p class="reveal-text beat" data-delay="5000">...</p>
+            <p class="reveal-text" data-delay="5500">wait no</p>
+            <p class="reveal-text" data-delay="6000">he just wants to catch up with the GOAT energy</p>
+            <p class="reveal-text smaller italic" data-delay="6500">(the hitting on you part is still true tho)</p>
+        </div>
+    </section>
+
+    <!-- Section 5: The Question -->
+    <section class="section section-5" id="section5">
+        <div class="content">
+            <h2 class="reveal-text" data-delay="0">So here's the deal:</h2>
+            <p class="reveal-text question" data-delay="500">Coffee Chat W The GOAT?</p>
+            <p class="reveal-text time" data-delay="900">Wednesday, Feb 18 • 9:30 PM</p>
+            <p class="reveal-text subtext" data-delay="1200">15 minutes of pure greatness via Google Meet</p>
+            <p class="reveal-text subtext smaller" data-delay="1500">(you're welcome in advance)</p>
+
+            <div class="button-container reveal-text" data-delay="1900" id="buttonContainer">
+                <button id="yesBtn" class="choice-btn yes-btn">YES, I'M IN! 🐐</button>
+                <button id="noBtn" class="choice-btn no-btn">no thanks</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Section (hidden initially) -->
+    <section class="section section-success" id="successSection" style="display: none;">
+        <div class="content">
+            <h1 class="success-title">W DECISION! 🎉</h1>
+            <p class="success-text">The GOAT will grace you with his presence at</p>
+            <p class="success-time"><span class="golden-text">9:30 PM Tonight</span></p>
+
+            <a href="https://meet.google.com/ajw-grcn-kff" target="_blank" class="meet-link">
+                📹 Join the Google Meet
+            </a>
+
+            <div class="disclaimer">
+                <p>Remember: He's hitting on you but doesn't want you.</p>
+                <p>He just wanted to catch up.</p>
+                <p class="pink-text">...the hitting on you is still happening tho 😏</p>
+            </div>
+
+            <button id="absBtn" class="abs-btn">
+                👀 Check out Prahaas's EPIC ABS 💪
+            </button>
+        </div>
+        <div id="confetti-container"></div>
+    </section>
+
+    <!-- Caught Lacking Modal -->
+    <div id="caughtModal" class="modal caught-modal">
+        <div class="modal-content caught-content">
+            <h2>NAH 📸</h2>
+            <h1>CAUGHT LACKING</h1>
+            <p>You really tried to see the abs huh?</p>
+            <p class="smaller italic">down bad fr fr</p>
+            <button id="okFineBtn" class="ok-fine-btn">ok fine... if you REALLY want to see them 👀</button>
+        </div>
+    </div>
+
+    <!-- Abs Modal -->
+    <div id="absModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>BEHOLD... THE EPIC ABS 💪🔥</h2>
+            <img src="images/abs.jpg" alt="Epic Abs" class="abs-image">
+            <p class="abs-caption">You're welcome. Now go touch grass.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
